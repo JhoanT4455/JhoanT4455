@@ -22,6 +22,20 @@ Open [variant-kit](https://github.com/JhoanT4455/variant-kit) for the code and [
 | Read it | [ab-test-math](https://github.com/JhoanT4455/ab-test-math): sample size, traffic split and result. JavaScript |
 | Write it down | [cro-qa-playbook](https://github.com/JhoanT4455/cro-qa-playbook): test card, bug report, result and weekly update, with examples |
 
+## Free skills on Agensi
+
+I also publish skills for AI agents on Agensi, a marketplace for agent skills. These three are free and live, and each one passed its security review.
+
+[![Store Page Check: is this page ready?](https://jhoant4455.github.io/skill-1.webp)](https://www.agensi.io/skills/store-page-check-go-or-no-go-before-launch)
+
+| Skill | What it does |
+|---|---|
+| [Store Page Check](https://www.agensi.io/skills/store-page-check-go-or-no-go-before-launch) | Is the page ready for visitors? It answers GO, NO GO or NOT PROVEN, with proof and three fixes. |
+| [Ad Promise Check](https://www.agensi.io/skills/ad-promise-check-does-your-landing-page-keep-it) | Does the page keep what the ad says? It compares every price, code, date and claim. |
+| [Buyer Words](https://www.agensi.io/skills/buyer-words-customer-reviews-to-product-page-text) | Turns customer reviews into product page text. Every line points to real reviews. |
+
+Need a skill for a job your team repeats every week? [Write to me on Upwork](https://www.upwork.com/freelancers/~01779a0bcab24f74fc).
+
 ## More
 
 | Repository | What it does |
